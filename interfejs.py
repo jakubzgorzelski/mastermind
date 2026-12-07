@@ -1,3 +1,5 @@
+from silnik import silnik
+from ocena import ocena
 # Interfejs gry
 print("==========================")
 print("       MASTERMIND")
